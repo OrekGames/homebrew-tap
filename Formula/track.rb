@@ -23,25 +23,25 @@ class Track < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/OrekGames/track-cli/releases/download/v2.0.0/track-2.0.0-aarch64-apple-darwin.tar.gz"
-      sha256 "0fe3382276eaf54aaa732e9306ce9f0b75c5ff8626b2015eb51b59c5a56fba7b"
+      url "https://github.com/OrekGames/track-cli/releases/download/v2.0.1/track-2.0.1-aarch64-apple-darwin.tar.gz"
+      sha256 "e53f35f8eba2b98e64ebbf329fcadc70d91b67dd061ebfe9cf92c4a6cce40675"
     end
 
     on_intel do
-      url "https://github.com/OrekGames/track-cli/releases/download/v2.0.0/track-2.0.0-x86_64-apple-darwin.tar.gz"
-      sha256 "88617f60e041197411aeb9b1e502b34fc9f670b4c63af03868999dcac384b37d"
+      url "https://github.com/OrekGames/track-cli/releases/download/v2.0.1/track-2.0.1-x86_64-apple-darwin.tar.gz"
+      sha256 "5c128131a42fade7facb52d85530f6aed19637e582d8e28d536f23f76e634f96"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/OrekGames/track-cli/releases/download/v2.0.0/track-2.0.0-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "ff58a2bd9c28c024ad2cb9d3bf22f4a14eeaf09716c061443c5d3c86a861e4cf"
+      url "https://github.com/OrekGames/track-cli/releases/download/v2.0.1/track-2.0.1-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "759294b701943211a67b07c15f6dee8aac28d83a4bcf270bbe770ec679134877"
     end
 
     on_intel do
-      url "https://github.com/OrekGames/track-cli/releases/download/v2.0.0/track-2.0.0-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "cb17f0bfcf183fbfdb80d5a0e3aabbf724a826ec95d6d41a997f6249d511021d"
+      url "https://github.com/OrekGames/track-cli/releases/download/v2.0.1/track-2.0.1-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "5a63dcff62d003eb13d21036327fd761b6047518d23f58354eb2a4fbdcbafa66"
     end
   end
 
